@@ -65,3 +65,7 @@ from this repository alone. Tests that need the router are skipped. To connect y
 This is a research project, not a hardened security product. The macOS sandbox blocks known dangerous
 actions rather than everything by default, and still allows reading some system files. On Linux, the memory limit is per process.
 Don't use it to run code you believe is malicious.
+
+## License
+
+[MIT](LICENSE)
