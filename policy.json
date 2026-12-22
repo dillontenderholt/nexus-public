@@ -1,0 +1,26 @@
+{
+  "_note": "Operational controls. Edited by the human operator only; no NEXUS component writes this file.",
+  "allowed_models": [
+    "mock",
+    "local-small",
+    "local-large"
+  ],
+  "max_model_calls_per_run": 200,
+  "paid_models_require_approval": true,
+  "external_actions": "none",
+  "sandbox": "seatbelt (macOS) / bubblewrap (Linux): no network, no home/user files, writes only to its temp dir; NEXUS_SANDBOX=weak only for CI",
+  "proposal_acceptance": "requires >=1 independent replication with fresh cases that reproduces the effect (p<0.05) and pairs_misled==0",
+  "recall": {
+    "mode": "scoped",
+    "domains": [
+      "ledger-dates"
+    ],
+    "k": 3,
+    "_source": "Accepted provisionally after one replication (E4c): scoped recall for ledger-dates on local-small (llama3.1:8b), protocol v2, E4c task families only. Not evidence for other models or families. Changing this is an operator decision."
+  },
+  "circuit_threshold": 3,
+  "auto_candidates": [
+    "local-small",
+    "local-large"
+  ]
+}
